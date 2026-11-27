@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "@capacitor/android": "^8.5.0",
+    "@react-google-maps/api": "^2.20.8",
+    "@supabase/supabase-js": "^2.117.2",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.5.0",
+    "@capacitor/core": "^8.5.0"
+  },
+  "name": "apex_performance-main",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
