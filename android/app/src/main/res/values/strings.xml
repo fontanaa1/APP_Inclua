@@ -2,6 +2,6 @@
 <resources>
     <string name="app_name">INCLUA</string>
     <string name="title_activity_main">INCLUA</string>
-    <string name="package_name">com.apex.app</string>
-    <string name="custom_url_scheme">com.apex.app</string>
+    <string name="package_name">com.inclua.app</string>
+    <string name="custom_url_scheme">com.inclua.app</string>
 </resources>

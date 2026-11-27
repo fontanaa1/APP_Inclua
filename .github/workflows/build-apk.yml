@@ -1,12 +1,16 @@
+
 name: Build Android APK
 
 on:
   push:
-    branches: [ "main" ]
+    branches:
+      - main
+  workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout Source
         uses: actions/checkout@v4
@@ -16,14 +20,17 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Install Dependencies & Build Web
+      - name: Install Root Dependencies
+        run: npm install
+
+      - name: Install Dependencies and Build Web
         working-directory: ./gym
         run: |
           npm install
           npm run build
 
       - name: Setup Java
-        uses: actions/setup-java@v3
+        uses: actions/setup-java@v4
         with:
           distribution: 'zulu'
           java-version: '21'
@@ -42,3 +49,4 @@ jobs:
         with:
           name: INCLUA-App
           path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
