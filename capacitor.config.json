@@ -1,5 +1,5 @@
 {
   "appId": "com.inclua.app",
   "appName": "INCLUA",
-  "webDir": "dist"
+  "webDir": "gym/dist"
 }
