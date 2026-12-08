@@ -5,7 +5,7 @@
 > **"Treinar com segurança é treinar para todos!"**
 
 * **Status do Projeto:** Concluido — Projeto de Conclusão de Curso (PCC)
-* **Acesse:https://app-inclua.vercel.app/
+* **Acesse:** https://app-inclua.vercel.app/
 
 * **Equipe:** Phoenix Dev's
 
