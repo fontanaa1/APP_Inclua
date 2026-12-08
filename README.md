@@ -1,12 +1,11 @@
 # ♿🏋️‍♂️ INCLUA
 
-https://app-inclua.vercel.app/
-
 ### Tecnologia, acessibilidade e inclusão para aproximar pessoas com deficiência física de academias mais acessíveis e seguras.
 
 > **"Treinar com segurança é treinar para todos!"**
 
-* **Status do Projeto:** Em desenvolvimento — Projeto de Conclusão de Curso (PCC)
+* **Status do Projeto:** Concluido — Projeto de Conclusão de Curso (PCC)
+* **Acesse:https://app-inclua.vercel.app/
 
 * **Equipe:** Phoenix Dev's
 
