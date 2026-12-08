@@ -273,35 +273,6 @@ INCLUA/
 
 * **Transparência e Cuidados:** A plataforma tem caráter informativo e colaborativo; o cadastro de um recurso pela academia não substitui laudos técnicos oficiais, e relatos de usuários passam por moderação antes de qualquer conclusão.
 
-## 📌 Próximas Etapas (Roadmap)
-
-* \[x\] Estruturar ideia, público-alvo, personas e levantamento de necessidades PcD
-
-* \[ \] Consolidar requisitos funcionais, não funcionais e protótipos de alta fidelidade
-
-* \[ \] Validar modelagem do banco de dados no Supabase
-
-* \[ \] Implementar autenticação completa (E-mail/Senha e Google OAuth)
-
-* \[ \] Desenvolver pesquisa, mapa interativo e visualização de acessibilidade das academias
-
-* \[ \] Implementar módulo de relatos de problemas e reclamações
-
-* \[ \] Realizar testes de usabilidade, responsividade e acessibilidade (teclado/leitores de tela)
-
-## 🤝 Contribuição
-
-O desenvolvimento segue o fluxo Kanban do grupo **Phoenix Dev's**:
-
-1. Verifique a tarefa atribuída no quadro da Sprint;
-
-2. Crie uma branch ou mantenha as alterações focadas no escopo da tarefa;
-
-3. Utilize mensagens de commit claras e objetivas;
-
-4. Abra um **Pull Request** e solicite revisão de outro integrante da equipe;
-
-5. Atualize o status no Kanban com as evidências da entrega.
 
 ## 📄 Licença
 
